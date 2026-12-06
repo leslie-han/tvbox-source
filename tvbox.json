@@ -1,0 +1,116 @@
+{
+  "urls": [
+    {
+      "name": "01. One线路",
+      "url": "https://raw.githubusercontent.com/leevi0709/one/main/jsm.json"
+    },
+    {
+      "name": "02. OK线路",
+      "url": "http://ok321.top/ok"
+    },
+    {
+      "name": "03. 饭太硬线路",
+      "url": "http://www.饭太硬.com/tv"
+    },
+    {
+      "name": "04. 道长线路",
+      "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json"
+    },
+    {
+      "name": "05. 香雅情线路",
+      "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "06. 潇洒线路",
+      "url": "https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json"
+    },
+    {
+      "name": "07. 小米线路",
+      "url": "http://www.mpanso.com/小米/DEMO.json"
+    },
+    {
+      "name": "08. 王二小线路",
+      "url": "http://tvbox.王二小放牛娃.top"
+    },
+    {
+      "name": "09. 老刘备线路",
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json"
+    },
+    {
+      "name": "10. 肥猫线路",
+      "url": "http://肥猫.com"
+    },
+    {
+      "name": "11. 南风线路",
+      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+    },
+    {
+      "name": "12. 星辰线路",
+      "url": "https://fmbox.cc"
+    },
+    {
+      "name": "13. 喵影视",
+      "url": "http://www.meowtv.vip/tvbox.json"
+    },
+    {
+      "name": "14. 欧歌线路",
+      "url": "https://xn--tkh-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=欧歌tkh"
+    },
+    {
+      "name": "15. 不良帅线路",
+      "url": "https://notabug.org/qizhen15800/My9394/raw/master/%e4%b8%8d%e8%89%af%e5%b8%85.json"
+    },
+    {
+      "name": "16. 高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "17. 二哈线路",
+      "url": "https://raw.githubusercontent.com/2hacc/TVBox/refs/heads/main/oktv.json"
+    },
+    {
+      "name": "18. 巧技线路",
+      "url": "http://cdn.qiaoji8.com/tvbox.json"
+    },
+    {
+      "name": "19. 菜妮丝线路",
+      "url": "https://tv.xn--yhqu5zs87a.top"
+    },
+    {
+      "name": "20. 小马线路",
+      "url": "http://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "21. 俊哥线路",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "22. 网盘线路",
+      "url": "https://git.acwing.com/iduoduo/orange/-/raw/main/config.bin"
+    },
+    {
+      "name": "23. PG线路",
+      "url": "https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json"
+    },
+    {
+      "name": "24. 真心线路",
+      "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json"
+    },
+    {
+      "name": "25. 驸马线路",
+      "url": "http://fmys.top/fmys.json"
+    },
+    {
+      "name": "26. D佬魔改",
+      "url": "http://rihou.cc:555/nzk/nzk0722.json"
+    },
+    {
+      "name": "27. T4线路",
+      "url": "https://gitee.com/free-kingdom/dc/raw/main/T4.json"
+    },
+    {
+      "name": "28. 青龙线路",
+      "url": "https://gitee.com/yiwu369/6758/raw/master/1.json"
+    }
+  ]
+}
